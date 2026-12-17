@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Namespace
+
+metadata:
+  name: nginx
+  namespace: roboshop
+
+  labels:
+    name: nginx
+    project: roboshop
+    environment: dev
