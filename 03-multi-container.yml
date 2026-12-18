@@ -15,6 +15,7 @@ spec:
 
   - name: almalinux
     image: almalinux:9
+    command: ["sleep","300"]
 
     ports:
     - containerPort: 80

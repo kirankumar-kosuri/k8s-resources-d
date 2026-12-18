@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: error-test
+  namespace: roboshop
+
+spec:
+  containers:
+  # - name: nginx
+  #   image: nginxx
+  - name: almalinux
+    image: almalinux:9
+    ports:
+    - containerPort: 80
