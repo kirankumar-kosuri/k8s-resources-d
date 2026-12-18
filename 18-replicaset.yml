@@ -8,7 +8,7 @@ metadata:
     env: dev
     purpose: replicaset
 spec:
-  replicas: 3
+  replicas: 10
   selector:
     matchLabels:
       project: roboshop
