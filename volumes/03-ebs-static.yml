@@ -47,7 +47,7 @@ spec:
       claimName: ebs-static
 ---
 apiVersion: v1
-kind: Pod
+kind: Service
 metadata:
   name: nginx-ebs-static
 spec:
