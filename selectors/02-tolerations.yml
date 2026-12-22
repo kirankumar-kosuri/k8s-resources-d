@@ -28,7 +28,7 @@ spec:
         image: nginx:latest
 
       tolerations:
-      - key: "roboshop"
+      - key: "project"
         operator: "Equal"
-        value: "project"
+        value: "roboshop"
         effect: "NoSchedule"
