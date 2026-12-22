@@ -8,7 +8,7 @@ metadata:
     env: dev
     purpose: deployment
 spec:
-  replicas: 3
+  replicas: 1
   selector: 
     matchLabels:
       project: roboshop
