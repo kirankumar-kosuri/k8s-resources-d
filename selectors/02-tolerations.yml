@@ -18,6 +18,8 @@ spec:
         project: roboshop
         purpose: taint-tolerations
     spec:
+      nodeSelector:
+        kubernetes.io/hostname: ip-192-168-20-24.ec2.internal
       containers:
       - name: nginx
         image: nginx
