@@ -12,11 +12,29 @@ spec:
             operator: In
             values:
             - us-east-1c 
-        - matchExpressions:
-          - key: disktype 
+       
+          # - key: disktype 
+          #   operator: In
+          #   values:
+          #   - ssd  
+
+      preferredDuringSchedulingIgnoredDuringExecution:
+      - weight: 100
+        preference:
+          matchExpressions:
+          - key: project
             operator: In
             values:
-            - ssd            
+            - roboshop 
+
+      - weight: 200
+        preference:
+          matchExpressions:
+          - key: project
+            operator: In
+            values:
+            - amazon
+
   containers:
   - name: nginx
     image: nginx
