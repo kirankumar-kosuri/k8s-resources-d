@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx
+  namespace: roboshop
+  labels:
+    project: robosho
+    purpose: deployment
+spec:
+  replicas: 1
+  selector: 
+    matchLabels:
+      project: roboshop
+      purpose: deployment    
+  template:
+    metadata:
+      labels:
+        project: roboshop
+        purpose: deployment
+    spec:
+      containers:
+      - name: nginx
+        image: nginx
