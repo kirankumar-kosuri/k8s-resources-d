@@ -13,10 +13,27 @@ spec:
             values:
             - us-east-1f
 
-          - key: disktype
+          # - key: disktype
+          #   operator: In
+          #   values:
+          #   - ssd
+
+      preferredDuringSchedulingIgnoredDuringExecution:
+      - weight: 10
+        preference:
+          matchExpressions:
+          - key: project
             operator: In
             values:
-            - ssd
+            - robosho  
+
+      - weight: 20
+        preference:
+          matchExpressions:
+          - key: project
+            operator: In
+            values:
+            - amazon  
 
   containers:
   - name: nginx
