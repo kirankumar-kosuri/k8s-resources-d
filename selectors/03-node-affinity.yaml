@@ -11,7 +11,12 @@ spec:
           - key: topology.kubernetes.io/zone 
             operator: In
             values:
-            - us-east-1f       
+            - us-east-1f
+
+          - key: topology.kubernetes.io/zone 
+            operator: disktype
+            values:
+            - ssd      
   containers:
   - name: nginx
     image: nginx
