@@ -19,7 +19,7 @@ spec:
           #   - ssd
 
       preferredDuringSchedulingIgnoredDuringExecution:
-      - weight: 10
+      - weight: 100
         preference:
           matchExpressions:
           - key: project
