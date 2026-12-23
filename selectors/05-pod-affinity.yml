@@ -24,6 +24,8 @@ spec:
             operator: In
             values:
             - pod-1
+        topologyKey: kubernetes.io/hostname
+
   containers:
   - name: nginx
     image: nginx
