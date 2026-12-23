@@ -19,7 +19,7 @@ spec:
           #   - ssd  
 
       preferredDuringSchedulingIgnoredDuringExecution:
-      - weight: 50
+      - weight: 80
         preference:
           matchExpressions:
           - key: project
@@ -27,7 +27,7 @@ spec:
             values:
             - roboshop 
 
-      - weight: 100
+      - weight: 50
         preference:
           matchExpressions:
           - key: project
