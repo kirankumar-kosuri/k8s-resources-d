@@ -25,7 +25,7 @@ spec:
           - key: project
             operator: In
             values:
-            - robosho  
+            - roboshop 
 
       - weight: 20
         preference:
